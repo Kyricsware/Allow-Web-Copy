@@ -1,0 +1,19 @@
+// ==UserScript==
+// @name         允许网页复制（简单粗暴版）
+// @namespace    http://tampermonkey.net/
+// @version      1.0
+// @description  允许页面选择文字
+// @match        *://*/*
+// @grant        none
+// ==/UserScript==
+
+(function() {
+    'use strict';
+
+    var eles = document.getElementsByTagName('*');
+
+    for (var i = 0; i < eles.length; i++) {
+        eles[i].style.userSelect = 'text';
+    }
+
+})();
